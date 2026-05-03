@@ -1,0 +1,26 @@
+[
+  {
+    "scenario": "Register user from USA",
+    "country": "United States",
+    "state": "California",
+    "city": "San Francisco",
+    "zipcode": "94105",
+    "mobileNumber": "1234567890"
+  },
+  {
+    "scenario": "Register user from Canada",
+    "country": "Canada",
+    "state": "Ontario",
+    "city": "Toronto",
+    "zipcode": "M5V 2H1",
+    "mobileNumber": "9876543210"
+  },
+  {
+    "scenario": "Register user from India",
+    "country": "India",
+    "state": "Punjab",
+    "city": "Mohali",
+    "zipcode": "160071",
+    "mobileNumber": "9041012345"
+  }
+]

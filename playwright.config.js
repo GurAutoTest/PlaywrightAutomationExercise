@@ -15,6 +15,7 @@ module.exports = defineConfig({
     ['list'],
     ['html', { open: 'never', outputFolder: 'playwright-report' }],
     ['json', { outputFile: 'test-results/results.json' }],
+    ['allure-playwright', { outputFolder: 'allure-results' }]
   ],
   timeout: 60000,
   expect: {
@@ -22,9 +23,9 @@ module.exports = defineConfig({
   },
   use: {
     baseURL: 'https://automationexercise.com',
-    trace: 'on-first-retry',
-    screenshot: 'only-on-failure',
-    video: 'retain-on-failure',
+    trace: 'on', // Record trace for every test
+    screenshot: 'on', // Take screenshot for every test
+    video: 'on-first-retry',
     actionTimeout: 15000,
     navigationTimeout: 30000,
     headless: true,

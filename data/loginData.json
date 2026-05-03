@@ -1,0 +1,23 @@
+[
+  {
+    "scenario": "Login with valid credentials",
+    "email": "testautomation_pw@yopmail.com",
+    "password": "Test@1234",
+    "expectedResult": "success",
+    "tcId": "TC-LOGIN-001"
+  },
+  {
+    "scenario": "Login with invalid email",
+    "email": "invaliduser@fakeemail.com",
+    "password": "WrongPassword123",
+    "expectedResult": "error_invalid",
+    "tcId": "TC-LOGIN-002"
+  },
+  {
+    "scenario": "Login with wrong password",
+    "email": "testautomation_pw@yopmail.com",
+    "password": "IncorrectPassword",
+    "expectedResult": "error_invalid",
+    "tcId": "TC-LOGIN-003"
+  }
+]

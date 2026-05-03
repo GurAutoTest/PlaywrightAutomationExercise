@@ -13,7 +13,9 @@
     "test:debug": "npx playwright test --debug",
     "test:ui": "npx playwright test --ui",
     "report": "npx playwright show-report",
-    "test:login": "npx playwright test tests/auth/login.spec.js"
+    "test:login": "npx playwright test tests/auth/login.spec.js",
+    "allure:generate": "allure generate allure-results --clean -o allure-report",
+    "allure:show": "allure open allure-report"
   },
   "keywords": [],
   "author": "",
